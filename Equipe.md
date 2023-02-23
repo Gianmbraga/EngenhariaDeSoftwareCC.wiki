@@ -2,4 +2,4 @@
 ### Filipe Bruhns Pio Pedroso
 ### Gianpietro Malheiros Braga
 ### Lucas Forge Freo
-### Yuri Popic Tierno
+### Yuri Tierno Popic
