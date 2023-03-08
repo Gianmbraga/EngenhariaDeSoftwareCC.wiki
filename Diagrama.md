@@ -6,3 +6,7 @@ Cancelamento do pedido
 Serviço de Garantia
 
 ![image](https://user-images.githubusercontent.com/100322410/223730627-5fb5da65-182a-4902-a16d-aaed95b1b5af.png)
+
+Avaliação de Instalação / Atendimento
+
+![fluxoAvaliação](https://user-images.githubusercontent.com/125613344/223738723-f48d5f63-da76-43ad-a2f5-a4ec0d348657.png)
