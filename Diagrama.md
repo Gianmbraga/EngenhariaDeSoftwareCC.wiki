@@ -10,3 +10,7 @@ Serviço de Garantia
 Avaliação de Instalação / Atendimento
 
 ![fluxoAvaliação](https://user-images.githubusercontent.com/125613344/223738723-f48d5f63-da76-43ad-a2f5-a4ec0d348657.png)
+
+Solicitar o Serviço
+
+![fluxosolicitacao](https://user-images.githubusercontent.com/88105038/224174286-616e6056-d89a-4778-ac18-720565a454b2.jpg)
