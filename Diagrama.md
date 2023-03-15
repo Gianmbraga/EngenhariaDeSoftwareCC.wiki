@@ -11,6 +11,10 @@ Avaliação de Instalação / Atendimento (Gianpietro Braga)
 
 ![fluxoAvaliação](https://user-images.githubusercontent.com/125613344/223738723-f48d5f63-da76-43ad-a2f5-a4ec0d348657.png)
 
+Agendamento de Instalação
+
+![diagrama](https://user-images.githubusercontent.com/125613344/225467032-27f3e479-c6aa-41fb-be69-26c54899fda4.png)
+
 Solicitar o Serviço (Lucas Forge)
 
 ![fluxosolicitacao](https://user-images.githubusercontent.com/88105038/224174286-616e6056-d89a-4778-ac18-720565a454b2.jpg)
