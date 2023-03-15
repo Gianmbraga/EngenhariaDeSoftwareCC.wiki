@@ -17,4 +17,5 @@ Agendamento de Instalação (Gianpietro Braga)
 
 Solicitar o Serviço (Lucas Forge)
 
-![fluxosolicitacao](https://user-images.githubusercontent.com/88105038/224174286-616e6056-d89a-4778-ac18-720565a454b2.jpg)
+![fluxosolicitacao](https://user-images.githubusercontent.com/88105038/225467868-5197fbd9-89f8-4b84-a26c-19d449bddd1a.png)
+
