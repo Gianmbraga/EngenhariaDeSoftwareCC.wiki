@@ -5,7 +5,7 @@ Cancelamento do pedido
 
 Serviço de Garantia
 
-![image](https://user-images.githubusercontent.com/100322410/223730627-5fb5da65-182a-4902-a16d-aaed95b1b5af.png)
+![image](https://user-images.githubusercontent.com/100322410/225418410-ff34a0f9-75a4-48fd-a0d6-ef5087e25db8.jpeg)
 
 Avaliação de Instalação / Atendimento
 
