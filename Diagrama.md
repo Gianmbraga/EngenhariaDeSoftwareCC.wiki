@@ -11,7 +11,7 @@ Avaliação de Instalação / Atendimento (Gianpietro Braga)
 
 ![fluxoAvaliação](https://user-images.githubusercontent.com/125613344/223738723-f48d5f63-da76-43ad-a2f5-a4ec0d348657.png)
 
-Agendamento de Instalação
+Agendamento de Instalação (Gianpietro Braga)
 
 ![diagrama](https://user-images.githubusercontent.com/125613344/225467032-27f3e479-c6aa-41fb-be69-26c54899fda4.png)
 
