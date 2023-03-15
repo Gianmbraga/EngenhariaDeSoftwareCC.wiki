@@ -13,7 +13,7 @@ Avaliação de Instalação / Atendimento (Gianpietro Braga)
 
 Agendamento de Instalação (Gianpietro Braga)
 
-![Fluxo](https://user-images.githubusercontent.com/125613344/225467352-1d397e0d-399e-48a3-a94b-033cfac4a2c3.png)
+![OFluxo](https://user-images.githubusercontent.com/125613344/225468804-26e7d6e1-de0d-493a-912d-6183bc244377.png)
 
 Solicitar o Serviço (Lucas Forge)
 
