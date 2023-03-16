@@ -1,6 +1,6 @@
 Cancelamento do pedido (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/225467217-f33957ad-21e2-4185-b134-160646d00ca6.png)
+![image](https://user-images.githubusercontent.com/85034429/225767975-5002911b-4051-4023-a547-4ec8cb7844c0.png)
 
 
 Serviço de Garantia (Filipe Pedroso)
