@@ -5,7 +5,7 @@ Cancelamento do pedido (Yuri Popic)
 
 Serviço de Garantia (Filipe Pedroso)
 
-![image](https://user-images.githubusercontent.com/100322410/225467013-8b57e311-5422-4533-9c5c-a7ac67adf3f2.png)
+![image](https://user-images.githubusercontent.com/100322410/225765702-6fe5629b-2e5f-4a5b-b7b1-7c3b07767adb.png)
 
 Avaliação de Instalação / Atendimento (Gianpietro Braga)
 
