@@ -9,11 +9,11 @@ Serviço de Garantia (Filipe Pedroso)
 
 Avaliação de Instalação / Atendimento (Gianpietro Braga)
 
-![fluxoAvaliação](https://user-images.githubusercontent.com/125613344/223738723-f48d5f63-da76-43ad-a2f5-a4ec0d348657.png)
+![DiagramaAvaliarServico](https://user-images.githubusercontent.com/125613344/225766954-e3ebbf07-f6f1-4c0b-acfc-657bf89f6164.png)
 
 Agendamento de Instalação (Gianpietro Braga)
 
-![OFluxo](https://user-images.githubusercontent.com/125613344/225468804-26e7d6e1-de0d-493a-912d-6183bc244377.png)
+![DiagramaAgendameno](https://user-images.githubusercontent.com/125613344/225767003-f05c2006-8abb-49ca-b3b4-50fef58341af.png)
 
 Solicitar o Serviço (Lucas Forge)
 
