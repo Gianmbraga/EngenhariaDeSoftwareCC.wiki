@@ -6,6 +6,10 @@ Finalizar pedido (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/228946721-0e483b05-173b-4698-90d4-929d481f96f4.png)
 
+Avaiação do pedido (Gianpietro Braga)
+
+![image](https://user-images.githubusercontent.com/125613344/228984713-612378a0-abb4-4ead-bc5d-5e5909daca6a.png)
+
 Pedidos realizados pelo solicitante
 
 ![image](https://user-images.githubusercontent.com/125613344/228909602-5cd9770a-fad4-4d48-9bb9-116a7933c1a9.png)
