@@ -1,8 +1,8 @@
-Página inicial
+Página inicial (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/228946660-927d90b7-ae6a-4c89-a1f7-d6da4c3c5da3.png)
 
-Finalizar pedido
+Finalizar pedido (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/228946721-0e483b05-173b-4698-90d4-929d481f96f4.png)
 
