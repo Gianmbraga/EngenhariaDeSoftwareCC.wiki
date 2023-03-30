@@ -1,7 +1,6 @@
 Página inicial
 
-![image](https://user-images.githubusercontent.com/125613344/228906863-0b37d1b9-4483-46c6-af5d-e0ac037381b5.png)
-
+![image](https://user-images.githubusercontent.com/85034429/228943346-272e32ef-6ed9-45a4-9337-af5614e3da96.png)
 
 Pedidos realizados pelo solicitante
 
