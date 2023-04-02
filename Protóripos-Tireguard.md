@@ -1,12 +1,12 @@
-Página inicial (Gianpietro Braga)
+Login (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/228946660-927d90b7-ae6a-4c89-a1f7-d6da4c3c5da3.png)
 
-Home (Yuri Popic)
+Página inicial (Yuri Popic)
 
 ![image](https://user-images.githubusercontent.com/85034429/229385501-9e8255d0-6af3-49d8-b394-ffe086c8de05.png)
 
-Finalizar pedido / solicitar pedido (Gianpietro Braga)
+Solicitar pedido (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/228946721-0e483b05-173b-4698-90d4-929d481f96f4.png)
 
