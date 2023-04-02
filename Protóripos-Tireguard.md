@@ -1,6 +1,6 @@
 Login (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/228946660-927d90b7-ae6a-4c89-a1f7-d6da4c3c5da3.png)
+![image](https://user-images.githubusercontent.com/85034429/229385796-b4ce5fb3-0683-40b8-8497-298e9883919c.png)
 
 Página inicial (Yuri Popic)
 
@@ -8,7 +8,7 @@ Página inicial (Yuri Popic)
 
 Solicitar pedido (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/228946721-0e483b05-173b-4698-90d4-929d481f96f4.png)
+![image](https://user-images.githubusercontent.com/85034429/229385823-639eac09-7a96-4f21-8b1d-2d7dfa31be81.png)
 
 Agendar pedido (Yuri Popic)
 
