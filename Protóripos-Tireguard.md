@@ -4,7 +4,7 @@ Página inicial (Gianpietro Braga)
 
 Home (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229385248-f6164f0e-8ba7-48d3-8f33-2d3a7a16bcdd.png)
+![image](https://user-images.githubusercontent.com/85034429/229385501-9e8255d0-6af3-49d8-b394-ffe086c8de05.png)
 
 Finalizar pedido / solicitar pedido (Gianpietro Braga)
 
