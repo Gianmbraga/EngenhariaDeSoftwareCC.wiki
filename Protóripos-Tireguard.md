@@ -14,9 +14,9 @@ Agendar pedido (Yuri Popic)
 
 ![image](https://user-images.githubusercontent.com/85034429/229388781-54737964-3129-4c6b-9736-d84d59c98fdc.png)
 
-Avaiação do pedido (Gianpietro Braga)
+Avaiação da instalação (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229385763-fb62c3bf-cab9-4fde-b1da-5ba7051647aa.png)
+![image](https://user-images.githubusercontent.com/85034429/229388943-9ec4eaf7-6507-49f1-bd09-7a73a21e6496.png)
 
 Pedidos realizados pelo solicitante
 
