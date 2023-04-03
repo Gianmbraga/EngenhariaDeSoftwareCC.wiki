@@ -29,7 +29,7 @@ Pedido selecionado
 --------------------------------------------------------------------
 Cancelamento do pedido (Lucas Forge Freo)
 
-![image](https://user-images.githubusercontent.com/85034429/229386689-2fa841a7-ff78-41cf-8921-8ff32f3d2665.png)
+![image](https://user-images.githubusercontent.com/85034429/229388049-08db93d6-88d9-44da-9eb1-c9f75db68f9d.png)
 
 ![Screenshot_1](https://user-images.githubusercontent.com/88105038/229122768-3888e418-780b-4e4a-a79e-9dd1b2b155fd.png)
 
