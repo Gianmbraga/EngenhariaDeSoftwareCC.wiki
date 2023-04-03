@@ -12,7 +12,7 @@ Solicitar pedido (Gianpietro Braga)
 
 Agendar pedido (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229385731-fca4bc72-f05b-46d1-965e-34244bac048d.png)
+![image](https://user-images.githubusercontent.com/85034429/229388781-54737964-3129-4c6b-9736-d84d59c98fdc.png)
 
 Avaiação do pedido (Gianpietro Braga)
 
