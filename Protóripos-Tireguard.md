@@ -1,6 +1,6 @@
 Login (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229837891-1d42aef2-4ec0-4349-bb8f-a2e6877bf912.png)
+![image](https://user-images.githubusercontent.com/85034429/229839014-574687ef-59e5-482f-a0ba-e53ca4884c4a.png)
 
 Página inicial (Yuri Popic)
 
