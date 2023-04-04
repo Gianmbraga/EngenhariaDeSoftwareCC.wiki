@@ -24,7 +24,7 @@ Cancelar pedido (Lucas Forge)
 
 Garantia (Filipe Pedroso)
 
-![image](https://user-images.githubusercontent.com/85034429/229841247-ef2480ae-2ac4-4c80-8392-6d30e2c7bf74.png)
-![image](https://user-images.githubusercontent.com/85034429/229841345-5920f6b8-7161-4199-963f-aa1a900d2dd9.png)
+![image](https://user-images.githubusercontent.com/85034429/229842104-a0c8ce26-c454-4dd2-a4c8-41f6027bc506.png)
+![image](https://user-images.githubusercontent.com/85034429/229842166-a7de4aad-85ce-487d-89c3-d442a08a5f7d.png)
 
 
