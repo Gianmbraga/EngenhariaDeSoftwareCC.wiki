@@ -24,8 +24,8 @@ Avaliar serviço (Gianpietro Braga)
 
 Cancelar pedido (Lucas Forge)
 
-![image](https://user-images.githubusercontent.com/85034429/229840138-901fa7bf-f179-4e34-b82c-2f2a1c92b27c.png)
-![image](https://user-images.githubusercontent.com/85034429/229899534-83e9bef6-3776-4a0c-9a4c-17fcfd7b2a7a.png)
+![image](https://user-images.githubusercontent.com/85034429/229899687-cf80c70b-119d-4656-8979-cd171cb79999.png)
+![image](https://user-images.githubusercontent.com/85034429/229899773-5bd74fb3-7123-4941-8ba6-24247bae206a.png)
 
 Garantia (Filipe Pedroso)
 
