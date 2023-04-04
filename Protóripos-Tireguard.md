@@ -18,3 +18,6 @@ Avaliar serviço (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/229839475-3bf7ab4f-347e-4b74-987d-b82aa353ff87.png)
 
+Cancelar pedido (Lucas Forge)
+
+![image](https://user-images.githubusercontent.com/85034429/229840138-901fa7bf-f179-4e34-b82c-2f2a1c92b27c.png)
