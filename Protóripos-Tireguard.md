@@ -16,7 +16,7 @@ Agendar serviço (Yuri Popic)
 
 Serviço solicitado (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229863147-55dce436-7063-4d65-8ffc-f060c11c6111.png)
+![image](https://user-images.githubusercontent.com/85034429/229898700-ad2017e6-03a4-4b4d-baa1-71034a5894f9.png)
 
 Avaliar serviço (Gianpietro Braga)
 
@@ -25,10 +25,11 @@ Avaliar serviço (Gianpietro Braga)
 Cancelar pedido (Lucas Forge)
 
 ![image](https://user-images.githubusercontent.com/85034429/229840138-901fa7bf-f179-4e34-b82c-2f2a1c92b27c.png)
+![image](https://user-images.githubusercontent.com/85034429/229899534-83e9bef6-3776-4a0c-9a4c-17fcfd7b2a7a.png)
 
 Garantia (Filipe Pedroso)
 
-![image](https://user-images.githubusercontent.com/85034429/229842104-a0c8ce26-c454-4dd2-a4c8-41f6027bc506.png)
-![image](https://user-images.githubusercontent.com/85034429/229842166-a7de4aad-85ce-487d-89c3-d442a08a5f7d.png)
+![image](https://user-images.githubusercontent.com/85034429/229898882-3d4d9fa1-e6c7-47ea-b517-f178b2ff1c35.png)
+![image](https://user-images.githubusercontent.com/85034429/229898944-fc980f37-bc5d-425c-9704-1c525851f6f8.png)
 
 
