@@ -4,17 +4,17 @@ Login (Gianpietro Braga)
 
 Página inicial (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229838090-3324918c-e3d8-46db-b103-df0a9842c736.png)
+![image](https://user-images.githubusercontent.com/85034429/229839253-ba97955c-5bbb-4ac4-90b6-48b5a1e1bff4.png)
 
 Solicitar serviço (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229838267-fda795eb-1f03-49f8-9313-cdb2e2012c74.png)
+![image](https://user-images.githubusercontent.com/85034429/229839323-3fdd85d5-07e7-42d0-ac6a-b2183cfd86b1.png)
 
 Agendar serviço (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229838449-2ae5800d-e34d-4f0f-b24e-056f27f6e83f.png)
+![image](https://user-images.githubusercontent.com/85034429/229839390-ae71a42e-2419-4061-ae17-5c4ac19d6985.png)
 
 Avaliar serviço (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229838659-5e961dc7-ee6d-4341-ad1b-a4060cc83710.png)
+![image](https://user-images.githubusercontent.com/85034429/229839475-3bf7ab4f-347e-4b74-987d-b82aa353ff87.png)
 
