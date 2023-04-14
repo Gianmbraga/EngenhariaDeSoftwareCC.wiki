@@ -1,6 +1,4 @@
-SOLICITAR SERVIÇO
-
-***
+### SOLICITAR SERVIÇO
 
 Login e página principal (Gianpietro Braga)
 
@@ -30,10 +28,14 @@ Avaliar serviço (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/229839475-3bf7ab4f-347e-4b74-987d-b82aa353ff87.png)
 
+***
+
 Cancelar pedido (Lucas Forge)
 
 ![image](https://user-images.githubusercontent.com/85034429/229899687-cf80c70b-119d-4656-8979-cd171cb79999.png)
 ![image](https://user-images.githubusercontent.com/85034429/229899773-5bd74fb3-7123-4941-8ba6-24247bae206a.png)
+
+***
 
 Garantia (Filipe Pedroso)
 
