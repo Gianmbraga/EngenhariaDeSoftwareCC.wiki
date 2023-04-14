@@ -16,7 +16,7 @@ Agendar serviço (Yuri Popic)
 
 Formas de pagamento (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/125613344/232125277-f94f9666-8218-4428-9dea-8dfec30389eb.png)
+![image](https://user-images.githubusercontent.com/125613344/232126976-e9a33ba3-9d59-4461-a058-68e586955321.png)
 
 Resumo do Pedido (Yuri Popic)
 
