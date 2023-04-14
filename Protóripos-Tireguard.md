@@ -6,9 +6,9 @@ Entrega (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/125613344/232124440-7d24b5bd-ee80-43d0-9aed-1cd193f8d49c.png)
 
-Solicitar serviço (Gianpietro Braga)
+Tipo de Serviço != entrega (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/229839323-3fdd85d5-07e7-42d0-ac6a-b2183cfd86b1.png)
+![image](https://user-images.githubusercontent.com/125613344/232124670-09eb69f9-62b4-40a9-a6b8-9760678b2c22.png)
 
 Agendar serviço (Yuri Popic), formas de pagamento e resumo do pedido (Gianpietro Braga)
 
