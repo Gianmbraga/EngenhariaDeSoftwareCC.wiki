@@ -1,4 +1,4 @@
-Login e menu (Gianpietro Braga)
+Login e página principal (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/125613344/232123202-e32dff27-dc73-4415-9cb8-9895351c56b2.png)
 
