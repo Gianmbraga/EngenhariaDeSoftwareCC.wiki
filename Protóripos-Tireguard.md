@@ -15,7 +15,7 @@ Serviço de instalação (Yuri Popic)
 
 Agendar serviço (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/125613344/232126815-595884cc-1759-46c9-9a76-a67a080d38aa.png)
+![image](https://user-images.githubusercontent.com/85034429/232139526-1bc8621d-a761-4fed-9ce3-22e1accd85d6.png)
 
 Formas de pagamento (Gianpietro Braga)
 
