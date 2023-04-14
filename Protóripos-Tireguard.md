@@ -1,6 +1,6 @@
 Login e página principal (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/125613344/232123202-e32dff27-dc73-4415-9cb8-9895351c56b2.png)
+![image](https://user-images.githubusercontent.com/125613344/232127593-e961b25f-f843-48f0-92e0-b20458f69111.png)
 
 Entrega (Gianpietro Braga)
 
