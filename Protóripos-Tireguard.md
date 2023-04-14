@@ -1,6 +1,6 @@
-Login (Gianpietro Braga)
+Login e menu (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229839014-574687ef-59e5-482f-a0ba-e53ca4884c4a.png)
+![image](https://user-images.githubusercontent.com/125613344/232123202-e32dff27-dc73-4415-9cb8-9895351c56b2.png)
 
 Página inicial (Yuri Popic)
 
