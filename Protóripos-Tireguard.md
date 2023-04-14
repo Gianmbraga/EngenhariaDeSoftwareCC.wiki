@@ -12,7 +12,7 @@ Solicitar serviço (Gianpietro Braga)
 
 Agendar serviço (Yuri Popic), formas de pagamento e resumo do pedido (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/125613344/232062931-b94b8762-77c9-4eb2-9212-93e226648968.png)
+![image](https://user-images.githubusercontent.com/125613344/232063635-5480aa9d-c0aa-4e7d-b469-449dd7d28845.png)
 
 Serviço solicitado (Yuri Popic)
 
