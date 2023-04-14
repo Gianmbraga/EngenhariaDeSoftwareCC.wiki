@@ -4,11 +4,11 @@ Login e página principal (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/232137699-91be5d84-9385-43df-8f8b-7aa980c7171f.png)
 
-Entrega (Gianpietro Braga)
+Serviço de entrega (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/125613344/232124440-7d24b5bd-ee80-43d0-9aed-1cd193f8d49c.png)
 
-Tipo de Serviço != entrega (Yuri Popic)
+Serviço de instalação (Yuri Popic)
 
 ![image](https://user-images.githubusercontent.com/85034429/232138482-1d23ea10-b20d-4057-8012-b8f0b8c45143.png)
 ![image](https://user-images.githubusercontent.com/85034429/232138561-5d926fa5-8e73-4166-bbfe-2505348aad42.png)
