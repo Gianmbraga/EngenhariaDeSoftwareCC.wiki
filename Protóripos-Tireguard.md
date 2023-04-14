@@ -20,7 +20,7 @@ Formas de pagamento (Gianpietro Braga)
 
 Resumo do Pedido (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/125613344/232126444-685fad08-e1fa-4880-ae80-24743d951f21.png)
+![image](https://user-images.githubusercontent.com/125613344/232127084-260c6c1a-7d9f-4d3a-9b33-d06c9a23f0a4.png)
 
 Avaliar serviço (Gianpietro Braga)
 
