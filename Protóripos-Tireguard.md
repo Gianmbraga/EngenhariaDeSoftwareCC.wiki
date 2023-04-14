@@ -10,9 +10,9 @@ Tipo de Serviço != entrega (Yuri Popic)
 
 ![image](https://user-images.githubusercontent.com/125613344/232124670-09eb69f9-62b4-40a9-a6b8-9760678b2c22.png)
 
-Agendar serviço (Yuri Popic), formas de pagamento e resumo do pedido (Gianpietro Braga)
+Agendar serviço (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/125613344/232063906-8d4fdfbd-febb-4f65-a552-a8969a014fe8.png)
+![image](https://user-images.githubusercontent.com/125613344/232124971-385a131c-3cbc-4345-8b90-5328e46e56c6.png)
 
 Serviço solicitado (Yuri Popic)
 
