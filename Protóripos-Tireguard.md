@@ -10,7 +10,7 @@ Solicitar serviço (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/229839323-3fdd85d5-07e7-42d0-ac6a-b2183cfd86b1.png)
 
-Agendar serviço (Yuri Popic)
+Agendar serviço (Yuri Popic / Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/125613344/232043830-94ae4ff8-4e63-40a9-8cbc-83502d4f40bb.png)
 
