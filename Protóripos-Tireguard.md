@@ -2,9 +2,9 @@ Login e página principal (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/125613344/232123202-e32dff27-dc73-4415-9cb8-9895351c56b2.png)
 
-Página inicial (Yuri Popic)
+Entrega (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/85034429/229839253-ba97955c-5bbb-4ac4-90b6-48b5a1e1bff4.png)
+![image](https://user-images.githubusercontent.com/125613344/232124440-7d24b5bd-ee80-43d0-9aed-1cd193f8d49c.png)
 
 Solicitar serviço (Gianpietro Braga)
 
