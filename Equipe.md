@@ -21,7 +21,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>[Filipe Bruhns Pio Pedroso](https://github.com/filipe-pedroso)</td>
+      <td> [Filipe Bruhns Pio Pedroso](https://github.com/filipe-pedroso) </td>
       <td>22.121.053-7</td>
     </tr>
     <tr>
