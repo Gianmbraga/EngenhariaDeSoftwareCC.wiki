@@ -36,7 +36,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>(CSU001) - Realiza cadastro:</td>
+      <td>(CSU001) - Acessa o software:</td>
       <td>Funcionalidade na qual o solicitante e a oficina credenciada irão realizar ao sistema</td>
     </tr>
     <tr>
