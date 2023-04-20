@@ -14,7 +14,7 @@
     </tr>
     <tr>
       <td>Oficina Credenciada:</td>
-      <td>Usuários intermediários usarão o sistema para disponibilizar seus serviços</td>
+      <td>Usuários intermediários que usarão o sistema para disponibilizar seus serviços</td>
     </tr>
     <tr>
       <td>Banco:</td>
