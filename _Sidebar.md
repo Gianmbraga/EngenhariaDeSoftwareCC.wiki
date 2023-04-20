@@ -9,4 +9,3 @@
 * [📊 Diagrama](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Diagrama)
 * [⚙️ Protótipos](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Prot%C3%B3ripos-Tireguard)
 * [📚 Casos de uso](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/%F0%9F%93%9A-Casos-de-uso)
-***
