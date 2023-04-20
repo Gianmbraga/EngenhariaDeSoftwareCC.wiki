@@ -22,3 +22,13 @@ Agendamento de Instalação (Gianpietro Braga)
 ![DiagramaAgendameno](https://user-images.githubusercontent.com/125613344/225767408-9b779df0-8a40-4c56-8369-32294ed60ff2.png)
 
 
+***
+
+<pre>### Membros do grupo:
+    <ul>
+        <li>Filipe Bruhns Pio Pedroso</li>
+        <li>Gianpietro Malheiros Braga</li>
+        <li>Lucas Forge Freo</li>
+        <li>Yuri Tierno popic</li>
+    </ul>
+</pre>
