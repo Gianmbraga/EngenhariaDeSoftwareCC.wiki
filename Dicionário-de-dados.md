@@ -17,13 +17,10 @@
 
 ***
 
-<table>
-  <thead>
-    <tr>
+<table><thead><tr>
       <th></th>
       <th>CSU001</th>
-    </tr>
-  </thead>
+    </tr></thead>
   <tbody>
     <tr>
       <td>Realiza cadastro:</td>
