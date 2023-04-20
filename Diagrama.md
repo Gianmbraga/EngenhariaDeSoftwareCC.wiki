@@ -24,8 +24,7 @@ Agendamento de Instalação (Gianpietro Braga)
 
 ***
 
-
-<pre> <h1>Membros do grupo</h1>
+<pre><h1>Membros do grupo</h1>
 Filipe Bruhns Pio Pedroso
 Gianpietro Malheiros Braga
 Lucas Forge Freo
