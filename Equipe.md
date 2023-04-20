@@ -1,6 +1,6 @@
 ## Integrantes do time da Tireguard Delivery
 
-[Filipe Bruhns Pio Pedroso - 22.121.053-7](//github.com/filipe-pedroso)
+[Filipe Bruhns Pio Pedroso - 22.121.053-7](https://github.com/filipe-pedroso)
 
 [Gianpietro Malheiros Braga - 22.121.054-5](https://github.com/Gianmbraga)
 
@@ -17,7 +17,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>[Filipe Bruhns Pio Pedroso](//github.com/filipe-pedroso) </td>
+      <td><a href="https://github.com/filipe-pedroso">Filipe Bruhns Pio Pedroso</a></td>
       <td>22.121.053-7</td>
     </tr>
     <tr>
