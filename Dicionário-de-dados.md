@@ -57,7 +57,7 @@
     </tr>
     <tr>
       <td>(CSU006) - Gerencia pagamento:</td>
-      <td>Funcionalidade na qual a responsabilidade é atribuída à Tireguard Delivery por meio de funcionalidade integrada</td>
+      <td>Funcionalidade na qual a responsabilidade é atribuída à Tireguard Delivery por meio de uma funcionalidade integrada</td>
     </tr>
     <tr>
       <td>(CSU007) - Solicita garantia:</td>
