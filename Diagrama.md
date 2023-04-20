@@ -24,7 +24,7 @@ Agendamento de Instalação (Gianpietro Braga)
 
 ***
 
-<pre><h1>Membros do grupo</h1>
+<pre><h3>Membros do grupo</h3>
 <a href="https://github.com/filipe-pedroso">Filipe Bruhns Pio Pedroso</a>
 <a href="https://github.com/Gianmbraga">Gianpietro Malheiros Braga</a>
 <a href="https://github.com/forgelucas">Lucas Forge Freo</a>
