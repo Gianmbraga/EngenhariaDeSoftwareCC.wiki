@@ -14,5 +14,5 @@
 5. (CSU005) - Avalia serviço: Funcionalidade na qual o solicitante realizará a avaliação pelo serviço prestado.
 6. (CSU006) - Gerencia pagamento: Funcionalidade na qual a responsabilidade é atribuída à Tireguard Delivery por meio de funcionalidade integrada.
 7. (CSU007) - Solicita garantia: Funcionalidade na qual o solicitante poderá pedir após a realização do serviço.</pre>
+
 ***
-[^1]: Esta é a explicação da nota de rodapé.
