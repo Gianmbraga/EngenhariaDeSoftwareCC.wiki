@@ -44,3 +44,10 @@ Avaliar serviço (Gianpietro Braga)
 ![image](https://user-images.githubusercontent.com/85034429/229898944-fc980f37-bc5d-425c-9704-1c525851f6f8.png)
 
 
+***
+
+<pre><h1>Membros do grupo</h1>
+<a href="https://github.com/filipe-pedroso">Filipe Bruhns Pio Pedroso</a>
+<a href="https://github.com/Gianmbraga">Gianpietro Malheiros Braga</a>
+<a href="https://github.com/forgelucas">Lucas Forge Freo</a>
+<a href="https://github.com/yuripopic">Yuri Tierno Popic</a></pre>
