@@ -17,3 +17,17 @@
 7. (CSU007) - Solicita garantia: Funcionalidade na qual o solicitante poderá pedir após a realização do serviço.
 
 ***
+
+<div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+    <p>Aqui você pode adicionar suas anotações em formato Markdown.</p>
+    <p>Exemplo:</p>
+    <ul>
+        <li>Lista com marcadores</li>
+        <li><strong>Texto em negrito</strong></li>
+        <li><em>Texto em itálico</em></li>
+    </ul>
+    <p>Além disso, você também pode inserir código:</p>
+    <pre><code>print("Hello World!")</code></pre>
+    <p>O resultado será:</p>
+    <pre><code>Hello World!</code></pre>
+</div>
