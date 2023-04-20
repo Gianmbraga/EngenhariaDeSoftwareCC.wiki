@@ -25,7 +25,7 @@ Agendamento de Instalação (Gianpietro Braga)
 ***
 
 <pre><h1>Membros do grupo</h1>
-Filipe Bruhns Pio Pedroso
-Gianpietro Malheiros Braga
-Lucas Forge Freo
-Yuri Tierno popic</pre>
+<a href="https://github.com/filipe-pedroso">Filipe Bruhns Pio Pedroso</a>
+<a href="https://github.com/Gianmbraga">Gianpietro Malheiros Braga</a>
+<a href="https://github.com/forgelucas">Lucas Forge Freo</a>
+<a href="https://github.com/yuripopic">Yuri Tierno Popic</a></pre>
