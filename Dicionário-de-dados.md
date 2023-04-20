@@ -32,7 +32,6 @@
     </tr>
   </thead>
   <tbody>
-  
     <tr>
       <td>(CSU001) - Realiza agendamento:</td>
       <td>Funcionalidade na qual o solicitante irá agendar o serviço desejado de acordo com a disponibilidade do serviço.</td>
