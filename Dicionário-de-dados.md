@@ -3,7 +3,7 @@
 <table>
   <thead>
     <tr>
-      <th>Atores do Sistema</th>
+      <th>Atores</th>
       <th>Explicação</th>
     </tr>
   </thead>
@@ -30,7 +30,7 @@
 <table>
   <thead>
     <tr>
-      <th>Casos de uso</th>
+      <th>Casos</th>
       <th>Explicação</th>
     </tr>
   </thead>
