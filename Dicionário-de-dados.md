@@ -33,23 +33,23 @@
       <td>Funcionalidade na qual o solicitante irá agendar o serviço desejado de acordo com a disponibilidade do serviço.</td>
     </tr>
     <tr>
-      <td>Realiza pagamento (CSU003)</td>
+      <td>(CSU003) - Realiza pagamento:</td>
       <td>Funcionalidade na qual o solicitante irá realizar o pagamento do serviço escolhido</td>
     </tr>
     <tr>
-      <td>Realiza serviço (CSU004)</td>
+      <td>(CSU004) - Realiza serviço:</td>
       <td>Funcionalidade na qual a oficina credenciada realizará o serviço escolhido pelo solicitante</td>
     </tr>
     <tr>
-      <td>Avalia serviço (CSU005)</td>
+      <td>(CSU005) - Avalia serviço:</td>
       <td>Funcionalidade na qual o solicitante realizará a avaliação pelo serviço prestado</td>
     </tr>
     <tr>
-      <td>Gerencia pagamento (CSU006)</td>
+      <td>(CSU006) - Gerencia pagamento:</td>
       <td>Funcionalidade na qual a responsabilidade é atribuída à Tireguard Delivery por meio de funcionalidade integrada</td>
     </tr>
     <tr>
-      <td>Solicita garantia (CSU007)</td>
+      <td>(CSU007) - Solicita garantia:</td>
       <td>Funcionalidade na qual o solicitante poderá pedir após a realização do serviço</td>
     </tr>
   </tbody>
