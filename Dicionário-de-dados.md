@@ -25,32 +25,32 @@
   </thead>
   <tbody>
     <tr>
-      <td>(CSU001) - Realiza cadastro:</td>
+      <td>Realiza cadastro (CSU001)</td>
       <td>Funcionalidade na qual o solicitante e a oficina credenciada irão realizar ao sistema</td>
     </tr>
     <tr>
-      <td>CSU002</td>
+      <td>Realiza agendamento (CSU002)</td>
       <td>Funcionalidade na qual o solicitante irá agendar o serviço desejado de acordo com a disponibilidade do serviço.</td>
     </tr>
     <tr>
-      <td>CSU003</td>
-      <td></td>
+      <td>Realiza pagamento (CSU003)</td>
+      <td>Funcionalidade na qual o solicitante irá realizar o pagamento do serviço escolhido</td>
     </tr>
     <tr>
-      <td>CSU004</td>
-      <td></td>
+      <td>Realiza serviço (CSU004)</td>
+      <td>Funcionalidade na qual a oficina credenciada realizará o serviço escolhido pelo solicitante</td>
     </tr>
     <tr>
-      <td>CSU005</td>
-      <td></td>
+      <td>Avalia serviço (CSU005)</td>
+      <td>Funcionalidade na qual o solicitante realizará a avaliação pelo serviço prestado</td>
     </tr>
     <tr>
-      <td>CSU006</td>
-      <td></td>
+      <td>Gerencia pagamento (CSU006)</td>
+      <td>Funcionalidade na qual a responsabilidade é atribuída à Tireguard Delivery por meio de funcionalidade integrada</td>
     </tr>
     <tr>
-      <td>CSU007</td>
-      <td></td>
+      <td>Solicita garantia (CSU007)</td>
+      <td>Funcionalidade na qual o solicitante poderá pedir após a realização do serviço</td>
     </tr>
   </tbody>
 </table>
