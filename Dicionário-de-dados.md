@@ -8,8 +8,7 @@
 
 ### Casos de uso:
 
-<table>
-  <thead>
+
     <tr>
       <th>Casos de uso</th>
       <th>Explicação</th>
@@ -44,7 +43,6 @@
       <td>(CSU007) - Solicita garantia:</td>
       <td>Funcionalidade na qual o solicitante poderá pedir após a realização do serviço</td>
     </tr>
-  </tbody>
-</table>
+
 
 ***
