@@ -4,7 +4,7 @@
   <thead>
     <tr>
       <th>Atores</th>
-      <th>Explicação</th>
+      <th>Descrição</th>
     </tr>
   </thead>
   <tbody>
@@ -31,7 +31,7 @@
   <thead>
     <tr>
       <th>Casos</th>
-      <th>Explicação</th>
+      <th>Descrição</th>
     </tr>
   </thead>
   <tbody>
