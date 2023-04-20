@@ -16,3 +16,18 @@
 7. (CSU007) - Solicita garantia: Funcionalidade na qual o solicitante poderá pedir após a realização do serviço.</pre>
 
 ***
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>CSU001</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Realiza cadastro:</td>
+      <td>Funcionalidade na qual o solicitante e a oficina credenciada irão realizar ao sistema.</td>
+    </tr>
+  </tbody>
+</table>
