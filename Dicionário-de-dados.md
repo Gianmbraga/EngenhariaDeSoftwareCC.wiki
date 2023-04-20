@@ -25,11 +25,11 @@
   </thead>
   <tbody>
     <tr>
-      <td>Realiza cadastro (CSU001)</td>
+      <td>(CSU001) - Realiza cadastro:</td>
       <td>Funcionalidade na qual o solicitante e a oficina credenciada irão realizar ao sistema</td>
     </tr>
     <tr>
-      <td>Realiza agendamento (CSU002)</td>
+      <td>(CSU002) - Realiza agendamento:</td>
       <td>Funcionalidade na qual o solicitante irá agendar o serviço desejado de acordo com a disponibilidade do serviço.</td>
     </tr>
     <tr>
