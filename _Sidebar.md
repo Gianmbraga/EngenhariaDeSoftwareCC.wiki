@@ -14,8 +14,8 @@
 ***
 
 ## Especificações CSU
-*[👉 Especificação CSU001](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU001)
-*[👉 Especificação CSU002](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU002)
-*[👉 Especificação CSU003](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU003)
-*[👉 Especificação CSU004](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU004)
+* [👉 Especificação CSU001](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU001)
+* [👉 Especificação CSU002](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU002)
+* [👉 Especificação CSU003](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU003)
+* [👉 Especificação CSU004](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Especifica%C3%A7%C3%A3o---CSU004)
 
