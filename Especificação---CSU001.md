@@ -18,8 +18,8 @@
       <td>2- TireGuard exibe página para tipo de serviços</td>
     </tr>
     <tr>
-      <td>3- </td>
-      <td>4- </td>
+      <td>3- Solicitante escolhe o tipo de serviço</td>
+      <td>4- TireGuard exibe página para</td>
     </tr>
     <tr>
       <td>5- </td>
