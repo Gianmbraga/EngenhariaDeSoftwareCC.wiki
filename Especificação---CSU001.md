@@ -9,7 +9,7 @@
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
-      <td>Ações da oficina</td>
+      <td><h4>Ações da oficina</h4></td>
     </tr>
     <tr>
       <td><a href="https://github.com/gianmbraga">Gianpietro Malheiros Braga</a></td>
