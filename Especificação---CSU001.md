@@ -1,11 +1,13 @@
 ### Integrantes do time da Tireguard Delivery
 
 <table>
+<!--
   <thead>
     <tr>
       <td><h3>CSU001 - Realiza Atendimento</h3></td>
     </tr>
   </thead>
+-->
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
