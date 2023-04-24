@@ -14,7 +14,7 @@
       <td><h4>Ações da oficina</h4></td>
     </tr>
     <tr>
-      <td>1- </td>
+      <td>1- Solicitante termina de escolher os produtos</td>
       <td>2- </td>
     </tr>
     <tr>
