@@ -3,7 +3,7 @@
 <table>
   <thead>
     <tr>
-      <td>![Casos de Uso](https://user-images.githubusercontent.com/125613344/234072466-91365e76-e503-4a5a-b5c5-8d94c4c2c651.jpg)</td>
+      <td>Nomes</td>
       <td>RA</th>
       <
     </tr>
