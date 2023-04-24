@@ -15,7 +15,7 @@
     </tr>
     <tr>
       <td>1- Solicitante termina de escolher os produtos</td>
-      <td>2- </td>
+      <td>2- TireGuard exibe página para tipo de serviços</td>
     </tr>
     <tr>
       <td>3- </td>
