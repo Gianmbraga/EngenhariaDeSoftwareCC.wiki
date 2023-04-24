@@ -12,16 +12,16 @@
       <td><h4>Ações da oficina</h4></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gianmbraga">Gianpietro Malheiros Braga</a></td>
-      <td>22.121.054-5</td>
+      <td>1- </td>
+      <td>2- </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/forgelucas">Lucas Forge Freo</a></td>
-      <td>22.121.081-8</td>
+      <td>3- </td>
+      <td>4- </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/yuripopic">Yuri Tierno Popic</a></td>
-      <td>22.121.046-1</td>
+      <td>5- </td>
+      <td>6- </td>
     </tr>
   </tbody>
 </table>
