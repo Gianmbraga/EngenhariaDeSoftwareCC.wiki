@@ -4,14 +4,12 @@
   <thead>
     <tr>
       <td><h3>CSU001 - Realiza Atendimento</h3></td>
-      <td>RA</th>
-      <
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/filipe-pedroso">Filipe Bruhns Pio Pedroso</a></td>
-      <td>22.121.053-7</td>
+      <td><h4>Ações do solicitante</h4></td>
+      <td>Ações da oficina</td>
     </tr>
     <tr>
       <td><a href="https://github.com/gianmbraga">Gianpietro Malheiros Braga</a></td>
