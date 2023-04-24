@@ -3,8 +3,9 @@
 <table>
   <thead>
     <tr>
-      <th>Nome</th>
-      <th>RA</th>
+      <td>![image](https://user-images.githubusercontent.com/125613344/234072291-445195dc-7f76-4b3f-a2ef-3d1c316a8c2f.png)</th>
+      <td>RA</th>
+      <
     </tr>
   </thead>
   <tbody>
