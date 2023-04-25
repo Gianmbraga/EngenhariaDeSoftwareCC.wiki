@@ -43,7 +43,6 @@
 
 
 ### CSU001 - Realiza Agendamento - Fluxo Alternativo 1
-
 <table>
   <tbody>
     <tr>
@@ -64,8 +63,8 @@
   </tbody>
 </table>
 
-### CSU001 - Realiza Agendamento - Fluxo Alternativo 2
 
+### CSU001 - Realiza Agendamento - Fluxo Alternativo 2
 <table>
   <tbody>
     <tr>
