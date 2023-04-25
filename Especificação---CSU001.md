@@ -59,3 +59,25 @@
     </tr>
   </tbody>
 </table>
+
+### CSU001 - Realiza Agendamento - Fluxo Alternativo 2
+
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>3- Solicitante escolhe serviço de instalação</td>
+      <td>3.1- TireGuard exibe página com tipo de serviço de instalação</td>
+    </tr>
+    <tr>
+      <td>3.2- Solicitante escolhe o tipo de serviço na oficina</td>
+      <td>3.3- TireGuard exibe página para inserção de nome de uma oficina para sua procura</td>
+    </tr>
+    <tr>
+      <td>3.2- Solicitante confirma o oficina escolhida</td>
+    </tr>
+  </tbody>
+</table>
