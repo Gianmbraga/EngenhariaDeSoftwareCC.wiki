@@ -26,6 +26,7 @@
 </table>
 
 
+
 ### CSU002 - Realiza Pagamento - Fluxo principal 
 <table>
   <tbody>
@@ -35,7 +36,7 @@
     </tr>
     <tr>
       <td>1 - Solicitante é direcionado para a tela de pagamento</td>
-      <td>2 - TireGuard exibe as opções para o solicitante efetuar o pagamento</td>
+      <td>2 - TireGuard exibe as opções de pagamento para o solicitante</td>
     </tr>
     <tr>
       <td>3 - Solicitante escolhe a opção de pagamento</td>
