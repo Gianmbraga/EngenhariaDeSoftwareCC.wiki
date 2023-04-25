@@ -2,6 +2,14 @@
 ### CSU001 - Realiza Agendamento - Fluxo principal 
 
 <table>
+   <tbody>
+      <tr>
+         <td></td>
+         <td>Realizar agendamento de pedido</td>
+      </tr>
+   </tbody>
+</table>
+<table>
 <!--
   <thead>
     <tr>
