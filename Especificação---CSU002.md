@@ -4,7 +4,7 @@
    <tbody>
       <tr>
          <td></td>
-         <td><h4>CSU002 - Realiza pagamento</h4></td>
+         <td><h4>CSU002 - Realiza Pagamento</h4></td>
       </tr>
       <tr>
          <td>Atores</td>
@@ -23,4 +23,36 @@
          <td>Os dados de pagamento são conferidos, o cliente e a oficina são notificados</td>
       </tr>
    </tbody>
+</table>
+
+
+### CSU002 - Realiza Pagamento - Fluxo principal 
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>1 - Solicitante é direcionado para a tela de pagamento</td>
+      <td>2 - TireGuard exibe as opções para o solicitante efetuar o pagamento</td>
+    </tr>
+    <tr>
+      <td>3 - Solicitante escolhe a opção de pagamento</td>
+      <td>4 - Em caso de pagamento com cartões, TireGuard exibe os cartões cadastrados pelo solicitante ou uma opção para cadastrar novos cartões</td>
+    </tr>
+    <tr>
+      <td>5 - Solicitante confirma a forma de pagamento</td>
+      <td>6 - TireGuard confere se foi selecionado uma opção de pagamento</td>
+    </tr>
+    <tr>
+      <td>7 - Solicitante confirma o pedido</td>
+      <td>8 - TireGuard confirma os dados</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>9 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
+    </tr>
+
+  </tbody>
 </table>
