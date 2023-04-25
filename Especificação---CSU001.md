@@ -4,7 +4,7 @@
    <tbody>
       <tr>
          <td></td>
-         <td><h4> &nbsp  CSU001 - Realiza agendamento</h4></td>
+         <td><h4>CSU001 - Realiza agendamento</h4></td>
       </tr>
       <tr>
          <td>Atores</td>
