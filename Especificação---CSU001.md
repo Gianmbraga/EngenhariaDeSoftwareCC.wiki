@@ -55,6 +55,7 @@
     </tr>
     <tr>
       <td>3.2- Solicitante escolhe o tipo de serviço de instalação domicílio</td>
+      <td>3.3- TireGuard exibe página para Inserção de endereço / confirmação de endereço</td>
     </tr>
   </tbody>
 </table>
