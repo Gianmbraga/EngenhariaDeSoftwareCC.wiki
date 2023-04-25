@@ -25,7 +25,7 @@
    </tbody>
 </table>
 
-
+***
 
 ### CSU002 - Realiza Pagamento - Fluxo principal 
 <table>
@@ -57,3 +57,5 @@
 
   </tbody>
 </table>
+
+***
