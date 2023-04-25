@@ -57,6 +57,9 @@
       <td>3.2- Solicitante escolhe o tipo de serviço de instalação domicílio</td>
       <td>3.3- TireGuard exibe página para Inserção de endereço / confirmação de endereço</td>
     </tr>
+    <tr>
+      <td>3.4- Solicitante confirma o endereço do agendamento</td>
+    </tr>
   </tbody>
 </table>
 
@@ -77,7 +80,7 @@
       <td>3.3- TireGuard exibe página para inserção de nome de uma oficina para sua procura</td>
     </tr>
     <tr>
-      <td>3.2- Solicitante confirma o oficina escolhida</td>
+      <td>3.4- Solicitante confirma o oficina escolhida</td>
     </tr>
   </tbody>
 </table>
