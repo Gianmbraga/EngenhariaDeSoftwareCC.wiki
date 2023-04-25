@@ -19,7 +19,7 @@
     </tr>
     <tr>
       <td>3- Solicitante escolhe o tipo de serviço</td>
-      <td>4- TireGuard exibe página para</td>
+      <td>4- TireGuard exibe página para Inserção de endereço / confirmação de endereço</td>
     </tr>
     <tr>
       <td>5- </td>
