@@ -80,7 +80,7 @@
       <td>3.3- TireGuard exibe página para inserção de nome de uma oficina para sua procura</td>
     </tr>
     <tr>
-      <td>3.4- Solicitante confirma o oficina escolhida</td>
+      <td>3.4- Solicitante confirma o oficina escolhida para o serviço</td>
     </tr>
   </tbody>
 </table>
