@@ -25,6 +25,7 @@
    </tbody>
 </table>
 
+***
 
 ### CSU001 - Realiza Agendamento - Fluxo principal 
 <table>
@@ -67,6 +68,7 @@
   </tbody>
 </table>
 
+***
 
 ### CSU001 - Realiza Agendamento - Fluxo Alternativo 1
 <table>
@@ -89,6 +91,7 @@
   </tbody>
 </table>
 
+***
 
 ### CSU001 - Realiza Agendamento - Fluxo Alternativo 2
 <table>
