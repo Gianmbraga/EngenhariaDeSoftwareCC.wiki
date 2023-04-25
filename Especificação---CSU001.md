@@ -5,7 +5,23 @@
    <tbody>
       <tr>
          <td></td>
-         <td>Realizar agendamento de pedido</td>
+         <td>CSU001 - Realiza agendamento</td>
+      </tr>
+      <tr>
+         <td>Atores</td>
+         <td>Solicitante / Oficina</td>
+      </tr>
+      <tr>
+         <td>Sumário</td>
+         <td>Agendamento do pedido</td>
+      </tr>
+      <tr>
+         <td>Pré-condições</td>
+         <td>TireGuard exibe página com os produtos à vontade do cliente</td>
+      </tr>
+      <tr>
+         <td>Pós-condições</td>
+         <td>TireGuard inicia o processamento do pedido com os requisitos solicitados pelo cliente</td>
       </tr>
    </tbody>
 </table>
