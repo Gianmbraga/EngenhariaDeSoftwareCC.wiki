@@ -1,4 +1,4 @@
-### CSU001 - Realiza Agendamento
+### CSU001 - Realiza Agendamento - Fluxo principal
 
 <table>
 <!--
@@ -36,6 +36,25 @@
     <tr>
       <td>11- Solicitante confirma o pedido</td>
       <td>12- TireGuard exibe página de resumo de pedido e inicia o pedido</td>
+    </tr>
+  </tbody>
+</table>
+
+
+### CSU001 - Realiza Agendamento - Fluxo Alternativo 1
+
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>3- Solicitante escolhe serviço de instalação</td>
+      <td>3.1- TireGuard exibe página com tipo de serviço de instalação</td>
+    </tr>
+    <tr>
+      <td>3.2- Solicitante escolhe o tipo de serviço de instalação domicílio</td>
     </tr>
   </tbody>
 </table>
