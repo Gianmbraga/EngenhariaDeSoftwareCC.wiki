@@ -103,10 +103,10 @@
     </tr>
     <tr>
       <td>3.2 - Solicitante escolhe o tipo de serviço na oficina</td>
-      <td>3.3 - TireGuard exibe página para inserção de nome de uma oficina para sua procura</td>
+      <td>3.3 - TireGuard exibe página para inserção de nome de uma oficina para procura</td>
     </tr>
     <tr>
-      <td>3.4 - Solicitante confirma o oficina escolhida para o serviço</td>
+      <td>3.4 - Solicitante confirma a oficina escolhida para o serviço</td>
     </tr>
   </tbody>
 </table>
