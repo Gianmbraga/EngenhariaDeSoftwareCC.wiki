@@ -35,7 +35,7 @@
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Define uma data e horário desejados para realização do serviço</td>
+      <td>1 - Define o horário e a data disponíveis para realização do serviço</td>
       <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
@@ -47,42 +47,39 @@
 
 ***
 
-## CSU003 - Confirma agendamento - Fluxo Alternativo
+## CSU003 - Confirma agendamento - Fluxo Alternativo 
 
-Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
+Caso a oficina credenciada recuse a realização do serviço solicitado:
 
 <table>
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
+      <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Solicitante informa algum dado errado na hora de efetuar o pagamento</td>
-      <td>2 - Tireguard informa ao solicitante que os dados foram inseridos incorretamente</td>
+      <td>1 - Define o horário e a data disponíveis para realização do serviço</td>
+      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
-      <td>3 - Solicitante revisa e corrige os dados errados</td>
-      <td>4 - Tireguard confirma os dados</td>
+      <td></td>
+      <td>3 - Retorna para o solicitante a recusa do agendamento</td>
     </tr>
-    <tr>
-      <td> </td>
-      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
-
   </tbody>
 </table>
+
 
 ***
 
 ## CSU003 - Confirma agendamento - Fluxo de Exeção
 
-Caso o solicitante não preenche todos os dados necessários:
+Caso a oficina credenciada tenha que cancelar o agendamento anteriormente confirmado:
 
 <table>
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
+      <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
       <td>1 - Solicitante não preenche todos os dados necessários</td>
