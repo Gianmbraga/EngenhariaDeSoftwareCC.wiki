@@ -35,24 +35,11 @@
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Solicitante é direcionado para a tela de pagamento</td>
+      <td>1 - Solicitante define uma data e horário desejados para realização do serviço</td>
       <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
-      <td>3 - Solicitante escolhe a opção de pagamento</td>
       <td>4 - Retorna para o solicitante a confirmação do agendamento</td>
-    </tr>
-    <tr>
-      <td>5 - Solicitante confirma a forma de pagamento</td>
-      <td>6 - TireGuard confere se foi selecionado uma opção de pagamento</td>
-    </tr>
-    <tr>
-      <td>7 - Solicitante confirma o pedido</td>
-      <td>8 - TireGuard confirma os dados</td>
-    </tr>
-    <tr>
-      <td> </td>
-      <td>9 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
     </tr>
   </tbody>
 </table>
