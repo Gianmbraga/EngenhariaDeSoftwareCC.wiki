@@ -12,11 +12,11 @@
       </tr>
       <tr>
          <td>Sumário</td>
-         <td>A oficina credenciada irá confirmar a disponibilidade do agendamento do serviço</td>
+         <td>A oficina credenciada irá confirmar a disponibilidade do agendamento do serviço, mediante a data selecionada pelo solicitante</td>
       </tr>
       <tr>
          <td>Pré-condições</td>
-         <td>A oficina credenciada deverá aceitar ou recusar a realização do serviço desejado, mediante a data selecionada pelo solicitante</td>
+         <td>O solicitante deverá ter realizado a seleção de uma data e horário definidas como disponíveis para agendamento</td>
       </tr>
       <tr>
          <td>Pós-condições</td>
