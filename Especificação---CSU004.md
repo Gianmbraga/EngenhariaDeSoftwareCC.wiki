@@ -39,12 +39,16 @@
       <td>2 - Recebe a solicitação de garantia e faz uma análise da solicitação</td>
     </tr>
     <tr>
-      <td>4 - Posta o produto no correio</td>
+      <td></td>
       <td>3 - Envia para o cliente um código de postagem</td>
     </tr>
     <tr>
-      <td>6 - Recebe o dinheiro de volta</td>
+      <td>4 - Posta o produto no correio</td>
       <td>5 - Analisa o produto e devolve o dinheiro ao cliente</td>
+    </tr>
+    <tr>
+      <td>6 - Recebe o dinheiro de volta</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
@@ -66,8 +70,12 @@ Caso a Tireguard Delievery recuse a solicitação de garantia:
       <td>2 - Recebe a solicitação de garantia e faz uma análise da solicitação</td>
     </tr>
     <tr>
-      <td>4 - Posta o produto no correio</td>
+      <td></td>
       <td>3 - Envia para o cliente um código de postagem</td>
+    </tr>
+    <tr>
+      <td>4 - Posta o produto no correio</td>
+      <td></td>
     </tr>
     <tr>
       <td></td>
