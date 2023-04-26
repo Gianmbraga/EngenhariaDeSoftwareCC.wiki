@@ -4,7 +4,7 @@
    <tbody>
       <tr>
          <td></td>
-         <td><h4>CSU002 - Realiza Pagamento</h4></td>
+         <td><h4>CSU003 - Confirma agendamento</h4></td>
       </tr>
       <tr>
          <td>Atores</td>
@@ -12,22 +12,22 @@
       </tr>
       <tr>
          <td>Sumário</td>
-         <td>Realiza pagamento do serviço solicitado</td>
+         <td>A oficina credenciada irá confirmar a disponibilidade do agendamento</td>
       </tr>
       <tr>
          <td>Pré-condições</td>
-         <td>O solicitante deve estar no nosso sistema e confirmado o pedido/agendamento</td>
+         <td>O solicitante deve estar no nosso sistema e ter selecionado uma data disponível para agendamento do serviço</td>
       </tr>
       <tr>
          <td>Pós-condições</td>
-         <td>Os dados de pagamento são conferidos, o cliente e a oficina são notificados</td>
+         <td>A oficina credenciada verifica a disponibilidade da data agendada e retorna se irá realizar o serviço desejado pelo solicitante</td>
       </tr>
    </tbody>
 </table>
 
 ***
 
-## CSU002 - Realiza Pagamento - Fluxo Principal 
+## CSU003 - Confirma agendamento - Fluxo Principal 
 <table>
   <tbody>
     <tr>
@@ -59,7 +59,7 @@
 
 ***
 
-## CSU002 - Realiza Pagamento - Fluxo Alternativo
+## CSU003 - Confirma agendamento - Fluxo Alternativo
 
 Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
 
@@ -86,7 +86,7 @@ Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
 
 ***
 
-## CSU002 - Realiza Pagamento - Fluxo de Exeção
+## CSU003 - Confirma agendamento - Fluxo de Exeção
 
 Caso o solicitante não preenche todos os dados necessários:
 
