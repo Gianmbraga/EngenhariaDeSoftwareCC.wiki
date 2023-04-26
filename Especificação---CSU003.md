@@ -39,6 +39,7 @@
       <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
+      <td></td>
       <td>4 - Retorna para o solicitante a confirmação do agendamento</td>
     </tr>
   </tbody>
