@@ -27,7 +27,7 @@
 
 ***
 
-### CSU002 - Realiza Pagamento - Fluxo Principal 
+## CSU002 - Realiza Pagamento - Fluxo Principal 
 <table>
   <tbody>
     <tr>
@@ -59,9 +59,9 @@
 
 ***
 
-### CSU002 - Realiza Pagamento - Fluxo Alternativo
+## CSU002 - Realiza Pagamento - Fluxo Alternativo
 
-# Caso o solicitante informou algum dado errado ao tentar efetuar o pagamento:
+### Caso o solicitante informou algum dado errado ao tentar efetuar o pagamento:
 
 <table>
   <tbody>
