@@ -75,10 +75,6 @@ Caso a Tireguard Delievery recuse a solicitação de garantia:
     </tr>
     <tr>
       <td>4 - Posta o produto no correio</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
       <td>5 - Analisa o produto e retorna ao cliente que a solicitação foi negada e explica o motivo</td>
     </tr>
   </tbody>
