@@ -86,7 +86,7 @@ Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
 
 ***
 
-## CSU002 - Realiza Pagamento - Fluxo de Exeção
+## CSU002 - Realiza Pagamento - Fluxo de Exceção
 
 Caso o solicitante não preenche todos os dados necessários:
 
