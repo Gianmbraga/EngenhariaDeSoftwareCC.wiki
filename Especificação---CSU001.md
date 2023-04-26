@@ -70,8 +70,8 @@
 
 ***
 
-### CSU001 - Realiza Agendamento - Fluxos alternativos
-## Fluxo escolha de instalação domicílio
+## CSU001 - Realiza Agendamento - Fluxos alternativos
+### Fluxo escolha de instalação domicílio
 <table>
   <tbody>
     <tr>
@@ -94,7 +94,7 @@
 
 ***
 
-## Fluxo escolha de instalação oficina
+### Fluxo escolha de instalação oficina
 <table>
   <tbody>
     <tr>
