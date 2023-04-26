@@ -78,7 +78,7 @@ Caso a oficina credenciada tenha que cancelar o agendamento anteriormente confir
 <table>
   <tbody>
     <tr>
-      <td><h4>Ações do solicitante/h4></td>
+      <td><h4>Ações do solicitante</h4></td>
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
