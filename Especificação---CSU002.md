@@ -61,7 +61,7 @@
 
 ## CSU002 - Realiza Pagamento - Fluxo Alternativo
 
-Caso o solicitante informou algum dado errado ao tentar efetuar o pagamento:
+Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
 
 <table>
   <tbody>
