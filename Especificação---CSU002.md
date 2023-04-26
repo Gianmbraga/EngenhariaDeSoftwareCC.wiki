@@ -85,3 +85,28 @@ Caso o solicitante informou algum dado errado ao tentar efetuar o pagamento:
 </table>
 
 ***
+
+## CSU002 - Realiza Pagamento - Fluxo de Exeção
+
+Caso o solicitante não preenche todos os dados necessários:
+
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>1 - Solicitante não preenche todos os dados necessários</td>
+      <td>2 - Tireguard informa ao solicitante que os dados estão incompletos</td>
+    </tr>
+    <tr>
+      <td>3 - Solicitante preenche os dados que faltam</td>
+      <td>4 - Tireguard confirma os dados</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
+
+  </tbody>
+</table>
