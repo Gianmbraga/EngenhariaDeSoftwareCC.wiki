@@ -27,7 +27,7 @@
 
 ***
 
-### CSU002 - Realiza Pagamento - Fluxo principal 
+### CSU002 - Realiza Pagamento - Fluxo Principal 
 <table>
   <tbody>
     <tr>
@@ -54,6 +54,32 @@
       <td> </td>
       <td>9 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
     </tr>
+  </tbody>
+</table>
+
+***
+
+### CSU002 - Realiza Pagamento - Fluxo Alternativo
+
+# Caso o solicitante informou algum dado errado ao tentar efetuar o pagamento:
+
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>1 - Solicitante informa algum dado errado na hora de efetuar o pagamento</td>
+      <td>2 - Tireguard informa ao solicitante que os dados foram inseridos incorretamente</td>
+    </tr>
+    <tr>
+      <td>3 - Solicitante revisa e corrige os dados errados</td>
+      <td>4 - Tireguard confirma os dados</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
 
   </tbody>
 </table>
