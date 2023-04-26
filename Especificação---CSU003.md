@@ -78,20 +78,19 @@ Caso a oficina credenciada tenha que cancelar o agendamento anteriormente confir
 <table>
   <tbody>
     <tr>
-      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações do solicitante/h4></td>
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Solicitante não preenche todos os dados necessários</td>
-      <td>2 - Tireguard informa ao solicitante que os dados estão incompletos</td>
+      <td></td>
+      <td>1 - Realiza o cancelamento do serviço anteriormente confirmado, devido algum fator interno</td>
     </tr>
     <tr>
-      <td>3 - Solicitante preenche os dados que faltam</td>
-      <td>4 - Tireguard confirma os dados</td>
+      <td></td>
+      <td>2 - notifica o solicitante do motivo do cancelamento e sugere uma próxima data disponível</td>
     </tr>
     <tr>
-      <td> </td>
-      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
-
+      <td>3- Escolhe seguir com uma data alternativa ou cancelar a solicitação</td>
+      <td></td>
   </tbody>
 </table>
