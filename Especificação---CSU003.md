@@ -59,7 +59,7 @@ Caso a oficina credenciada recuse a realização do serviço solicitado:
     </tr>
     <tr>
       <td>1 - Define o horário e a data disponíveis para realização do serviço</td>
-      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
+      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejada</td>
     </tr>
     <tr>
       <td></td>
