@@ -57,14 +57,6 @@
       <td>7 - Solicitante escolhe uma data disponível</td>
       <td>8 - TireGuard exibe página de resumo do pedido solicitando a forma de pagamento</td>
     </tr>
-    <tr>
-      <td>9 - Solicitante escolhe uma forma de pagamento</td>
-      <td>10 - TireGuard exibe página de resumo de pedido com um resumo do pedido e os dados todos preenchidos</td>
-    </tr>
-    <tr>
-      <td>11 - Solicitante confirma o pedido</td>
-      <td>12 - TireGuard exibe página de resumo de pedido e inicia o pedido</td>
-    </tr>
   </tbody>
 </table>
 
