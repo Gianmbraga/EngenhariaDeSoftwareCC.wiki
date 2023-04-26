@@ -93,7 +93,7 @@
 
 ***
 
-### CSU001 - Realiza Agendamento - Fluxo escolha de instalação na oficina
+### CSU001 - Realiza Agendamento - Fluxo escolha de instalação oficina
 <table>
   <tbody>
     <tr>
