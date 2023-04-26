@@ -91,6 +91,6 @@ Caso a oficina credenciada tenha que cancelar o agendamento anteriormente confir
     </tr>
     <tr>
       <td>3- Escolhe seguir com uma data alternativa ou cancelar a solicitação</td>
-      <td></td>
+      <td>4 - Caso o solicitante decida prosseguir com uma nova data, será realizada a confirmação do agendamento</td>
   </tbody>
 </table>
