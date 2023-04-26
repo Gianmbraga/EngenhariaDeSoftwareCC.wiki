@@ -42,9 +42,9 @@ Avaliar serviço (Gianpietro Braga)
 ***
 
 ### Garantia (Filipe Pedroso)
+![image](https://user-images.githubusercontent.com/100322410/234716484-f4bb5647-2005-4e66-a79d-b7cfb9497bc9.png)
+![image](https://user-images.githubusercontent.com/100322410/234716681-a5f3eba0-6b83-4aeb-8877-b98df98be1f5.png)
 
-![image](https://user-images.githubusercontent.com/85034429/229898882-3d4d9fa1-e6c7-47ea-b517-f178b2ff1c35.png)
-![image](https://user-images.githubusercontent.com/85034429/229898944-fc980f37-bc5d-425c-9704-1c525851f6f8.png)
 
 
 ***
