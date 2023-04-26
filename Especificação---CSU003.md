@@ -32,15 +32,15 @@
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
+      <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
       <td>1 - Solicitante é direcionado para a tela de pagamento</td>
-      <td>2 - TireGuard exibe as opções de pagamento para o solicitante</td>
+      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
       <td>3 - Solicitante escolhe a opção de pagamento</td>
-      <td>4 - Em caso de pagamento com cartões, TireGuard exibe os cartões cadastrados pelo solicitante ou uma opção para cadastrar novos cartões</td>
+      <td>4 - Retorna para o solicitante a confirmação do agendamento</td>
     </tr>
     <tr>
       <td>5 - Solicitante confirma a forma de pagamento</td>
