@@ -8,7 +8,7 @@
       </tr>
       <tr>
          <td>Atores</td>
-         <td>Solicitante</td>
+         <td>Oficina Credenciada</td>
       </tr>
       <tr>
          <td>Sumário</td>
@@ -16,7 +16,7 @@
       </tr>
       <tr>
          <td>Pré-condições</td>
-         <td>O solicitante deve estar no nosso sistema e ter selecionado uma data disponível para agendamento do serviço</td>
+         <td>A oficina credenciada deverá aceitar ou recusar a realização do serviço desejado, mediante a data selecionada pelo solicitante</td>
       </tr>
       <tr>
          <td>Pós-condições</td>
