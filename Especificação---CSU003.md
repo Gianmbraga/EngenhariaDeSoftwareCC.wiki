@@ -71,7 +71,7 @@ Caso a oficina credenciada recuse a realização do serviço solicitado:
 
 ***
 
-## CSU003 - Confirma agendamento - Fluxo de Exeção
+## CSU003 - Confirma agendamento - Fluxo de Exceção
 
 Caso a oficina credenciada tenha que cancelar o agendamento anteriormente confirmado:
 
