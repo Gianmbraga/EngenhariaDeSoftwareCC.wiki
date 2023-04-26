@@ -35,12 +35,12 @@
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Solicitante define uma data e horário desejados para realização do serviço</td>
+      <td>1 - Define uma data e horário desejados para realização do serviço</td>
       <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejadas</td>
     </tr>
     <tr>
       <td></td>
-      <td>4 - Retorna para o solicitante a confirmação do agendamento</td>
+      <td>3 - Retorna para o solicitante a confirmação do agendamento</td>
     </tr>
   </tbody>
 </table>
