@@ -12,7 +12,7 @@
       </tr>
       <tr>
          <td>Sumário</td>
-         <td>A oficina credenciada irá confirmar a disponibilidade do agendamento</td>
+         <td>A oficina credenciada irá confirmar a disponibilidade do agendamento do serviço</td>
       </tr>
       <tr>
          <td>Pré-condições</td>
