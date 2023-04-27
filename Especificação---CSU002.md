@@ -44,7 +44,7 @@
     </tr>
     <tr>
       <td>3 - Solicitante confirma a forma de pagamento</td>
-      <td>4 - TireGuard confere os dados</td>
+      <td>4 - TireGuard confirma os dados</td>
     </tr>
     <tr>
       <td>5 - Solicitante realiza o pagamento</td>
@@ -74,8 +74,8 @@ Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
       <td>4 - Tireguard confirma os dados</td>
     </tr>
     <tr>
+      <td>5 - Solicitante realiza o pagamento</td>
       <td> </td>
-      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
 
   </tbody>
 </table>
@@ -101,8 +101,8 @@ Caso o solicitante não preenche todos os dados necessários:
       <td>4 - Tireguard confirma os dados</td>
     </tr>
     <tr>
+      <td>5 - Solicitante realiza o pagamento </td>
       <td> </td>
-      <td>5 - TireGuard notifica o cliente e a oficina que vai realizar o serviço que o pagamento foi realizado com sucesso</td>
 
   </tbody>
 </table>
