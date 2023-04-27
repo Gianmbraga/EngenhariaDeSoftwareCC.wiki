@@ -10,8 +10,8 @@ Serviço de entrega (Gianpietro Braga)
 
 Serviço de instalação (Yuri Popic)
 
-![image](https://user-images.githubusercontent.com/85034429/232138482-1d23ea10-b20d-4057-8012-b8f0b8c45143.png)
-![image](https://user-images.githubusercontent.com/85034429/232138561-5d926fa5-8e73-4166-bbfe-2505348aad42.png)
+![image](https://user-images.githubusercontent.com/85034429/235008770-fa57445e-d1aa-4bcd-bc50-12d98bef2f59.png)
+![image](https://user-images.githubusercontent.com/85034429/235008806-43f8beca-2f87-4b26-9093-ab31ad12d9bc.png)
 
 Agendar serviço (Yuri Popic)
 
