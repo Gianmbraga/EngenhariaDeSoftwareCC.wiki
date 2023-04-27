@@ -6,7 +6,7 @@ Login e página principal (Gianpietro Braga)
 
 Serviço de entrega (Gianpietro Braga)
 
-![image](https://user-images.githubusercontent.com/125613344/232124440-7d24b5bd-ee80-43d0-9aed-1cd193f8d49c.png)
+![image](https://user-images.githubusercontent.com/85034429/235008461-cb4ede25-be33-4cd8-ba4b-360e113e5c2c.png)
 
 Serviço de instalação (Yuri Popic)
 
