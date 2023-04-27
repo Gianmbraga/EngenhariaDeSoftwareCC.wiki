@@ -72,15 +72,15 @@ Fluxo data de escolha ocupada / inválida
 <table>
     <tbody>
        <tr>
-          <td>6 - cliente escolhe uma data indisponível</td>
+          <td>6 - Solicitante escolhe uma data indisponível</td>
           <td>6.1 - Tireguard informa que a data está indisponível e solicita outra data</td>
        </tr>
        <tr>
-          <td>6.2 - cliente escolhe uma data que esteja disponível</td>
+          <td>6.2 - Solicitante escolhe uma data que esteja disponível</td>
           <td>6.3 - Tireguard informa que a data está disponível</td>
        </tr>
        <tr>
-          <td>6.4 - cliente confirma a data de agendamento</td>
+          <td>6.4 - Solicitante confirma a data de agendamento</td>
        </tr>
     </tbody>
 </table>
