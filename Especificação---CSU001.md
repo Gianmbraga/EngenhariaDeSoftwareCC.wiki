@@ -16,11 +16,11 @@
       </tr>
       <tr>
          <td>Pré-condições</td>
-         <td>TireGuard exibe página com os produtos à vontade do cliente</td>
+         <td>Solicitante escolhe o(s) produto(s) que deseja</td>
       </tr>
       <tr>
          <td>Pós-condições</td>
-         <td>TireGuard inicia o processamento do pedido com os requisitos solicitados pelo cliente</td>
+         <td>Solicitante confirma a data escolhida</td>
       </tr>
    </tbody>
 </table>
