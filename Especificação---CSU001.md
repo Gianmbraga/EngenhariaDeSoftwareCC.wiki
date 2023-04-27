@@ -16,7 +16,7 @@
       </tr>
       <tr>
          <td>Pré-condições</td>
-         <td>Solicitante escolhe o(s) produto(s) que deseja</td>
+         <td>Solicitante escolhe o(s) produto(s) desejado(s)</td>
       </tr>
       <tr>
          <td>Pós-condições</td>
