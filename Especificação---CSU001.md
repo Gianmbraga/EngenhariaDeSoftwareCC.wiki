@@ -42,20 +42,24 @@
       <td><h4>Ações da oficina</h4></td>
     </tr>
     <tr>
-      <td>1 - Solicitante termina de escolher os produtos</td>
-      <td>2 - TireGuard exibe página para tipo de serviços</td>
+      <td>1 - Solicitante escolhe o(s) produto(s) desejado(s)</td>
+      <td></td>
     </tr>
     <tr>
-      <td>3 - Solicitante escolhe o tipo de serviço</td>
-      <td>4 - TireGuard exibe página para Inserção de endereço / confirmação de endereço</td>
+      <td>2 - Solicitante opta por realizar o pedido</td>
+      <td>3 - Tireguard exibe página com os itens escolhidos e solicita o tipo de serviço</td>
     </tr>
     <tr>
-      <td>5 - Solicitante confirma o endereço de entrega</td>
-      <td>6 - TireGuard exibe página de resumo de pedido solicitando uma data de agendamento</td>
+      <td>4 - Solicitante escolhe o tipo de serviço e informa os dados necessários</td>
+      <td>5 - Tireguard exibe página com os itens escolhidos, tipo de serviço escolhido e solicita o agendamento do serviço</td>
     </tr>
     <tr>
-      <td>7 - Solicitante escolhe uma data disponível</td>
-      <td>8 - TireGuard exibe página de resumo do pedido solicitando a forma de pagamento</td>
+      <td>6 - Solicitante escolhe a data desejada para o agendamento</td>
+      <td>7 - Tireguard confirma a data escolhida</td>
+    </tr>
+    <tr>
+      <td>8 - Solicitante confirma agendamento</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
