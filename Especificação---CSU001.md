@@ -66,64 +66,21 @@
 
 ***
 
+
 ## CSU001 - Realiza Agendamento - Fluxos alternativos
-### Fluxo escolha de instalação domicílio
-<table>
-  <tbody>
-    <tr>
-      <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
-    </tr>
-    <tr>
-      <td>3 - Solicitante escolhe serviço de instalação</td>
-      <td>3.1 - TireGuard exibe página com tipo de serviço de instalação</td>
-    </tr>
-    <tr>
-      <td>3.2 - Solicitante escolhe o tipo de serviço de instalação domicílio</td>
-      <td>3.3 - TireGuard exibe página para Inserção de endereço / confirmação de endereço</td>
-    </tr>
-    <tr>
-      <td>3.4 - Solicitante confirma o endereço do agendamento</td>
-    </tr>
-  </tbody>
-</table>
-
-***
-
-### Fluxo escolha de instalação oficina
-<table>
-  <tbody>
-    <tr>
-      <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
-    </tr>
-    <tr>
-      <td>3 - Solicitante escolhe serviço de instalação</td>
-      <td>3.1 - TireGuard exibe página com tipo de serviço de instalação</td>
-    </tr>
-    <tr>
-      <td>3.2 - Solicitante escolhe o tipo de serviço na oficina</td>
-      <td>3.3 - TireGuard exibe página para inserção de nome de uma oficina para procura</td>
-    </tr>
-    <tr>
-      <td>3.4 - Solicitante confirma a oficina escolhida para o serviço</td>
-    </tr>
-  </tbody>
-</table>
-
 Fluxo data de escolha ocupada / inválida
 <table>
     <tbody>
        <tr>
-          <td>7 - cliente escolhe uma data indisponível</td>
-          <td>7.1 - TireGuard exibe para o cliente a tela da escolha de data informando-lhe que a data está indisponível e solicita outra data</td>
+          <td>6 - cliente escolhe uma data indisponível</td>
+          <td>6.1 - Tireguard informa que a data está indisponível e solicita outra data</td>
        </tr>
        <tr>
-          <td>7.2 - cliente escolhe uma data disponível</td>
-          <td>7.3 - TireGuard exibe para o cliente a tela da escolha de data lhe informando que a data está disponível</td>
+          <td>6.2 - cliente escolhe uma data que esteja disponível</td>
+          <td>6.3 - Tireguard informa que a data está disponível</td>
        </tr>
        <tr>
-          <td>7.4 - cliente confirma a data de agendamento</td>
+          <td>6.4 - cliente confirma a data de agendamento</td>
        </tr>
     </tbody>
 </table>
