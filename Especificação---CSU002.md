@@ -57,6 +57,33 @@
 
 ## CSU002 - Realiza Pagamento - Fluxo Alternativo
 
+Caso o solicitante deseja cadastrar um novo cartão para efetuar o pagamento:
+
+<table>
+  <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da oficina</h4></td>
+    </tr>
+    <tr>
+      <td>2.1 - Solicitante opta por cadastrar um novo cartão</td>
+      <td>2.2 - Tireguard solicita dados necessários</td>
+    </tr>
+    <tr>
+      <td>2.3 - Solicitante informa os dados</td>
+      <td>2.4 - Tireguard confirma os dados</td>
+    </tr>
+    <tr>
+      <td>2.5 - Solicitante realiza o pagamento</td>
+      <td> </td>
+
+  </tbody>
+</table>
+
+***
+
+## CSU002 - Realiza Pagamento - Fluxo de Exceção
+
 Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
 
 <table>
@@ -80,29 +107,3 @@ Caso o solicitante forneça algum dado errado ao tentar efetuar o pagamento:
   </tbody>
 </table>
 
-***
-
-## CSU002 - Realiza Pagamento - Fluxo de Exceção
-
-Caso o solicitante não preenche todos os dados necessários:
-
-<table>
-  <tbody>
-    <tr>
-      <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
-    </tr>
-    <tr>
-      <td>1 - Solicitante não preenche todos os dados necessários</td>
-      <td>2 - Tireguard informa ao solicitante que os dados estão incompletos</td>
-    </tr>
-    <tr>
-      <td>3 - Solicitante preenche os dados que faltam</td>
-      <td>4 - Tireguard confirma os dados</td>
-    </tr>
-    <tr>
-      <td>5 - Solicitante realiza o pagamento </td>
-      <td> </td>
-
-  </tbody>
-</table>
