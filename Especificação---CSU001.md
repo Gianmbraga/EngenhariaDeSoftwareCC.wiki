@@ -8,7 +8,7 @@
       </tr>
       <tr>
          <td>Atores</td>
-         <td>Solicitante / Oficina</td>
+         <td>Solicitante / Tireguard</td>
       </tr>
       <tr>
          <td>Sumário</td>
@@ -39,7 +39,7 @@
   <tbody>
     <tr>
       <td><h4>Ações do solicitante</h4></td>
-      <td><h4>Ações da oficina</h4></td>
+      <td><h4>Ações da Tireguard</h4></td>
     </tr>
     <tr>
       <td>1 - Solicitante escolhe o(s) produto(s) desejado(s)</td>
