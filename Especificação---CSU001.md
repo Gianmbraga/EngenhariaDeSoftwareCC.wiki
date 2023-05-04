@@ -71,6 +71,10 @@
 Fluxo data de escolha ocupada / inválida
 <table>
     <tbody>
+    <tr>
+      <td><h4>Ações do solicitante</h4></td>
+      <td><h4>Ações da Tireguard</h4></td>
+    </tr>
        <tr>
           <td>6 - Solicitante escolhe uma data indisponível para o agendamento</td>
           <td>6.1 - Tireguard informa que a data está indisponível e solicita outra data</td>
