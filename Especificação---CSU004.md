@@ -78,16 +78,16 @@ Caso a Tireguard Delievery recuse a solicitação de garantia:
       <td><h4>Ações da Tireguard Delievery</h4></td>
     </tr>
     <tr>
-      <td>1 - Acessa o pedido e solicita a garantia preenchendo o formulário</td>
-      <td>2 - Recebe a solicitação de garantia e faz uma análise da solicitação</td>
+      <td></td>
+      <td>1 - A Tireguard Delievery analisa o produto</td>
     </tr>
     <tr>
       <td></td>
-      <td>3 - Envia para o cliente um código de postagem</td>
+      <td>2 - A Tireguard Delievery informa que foi erro de montagem</td>
     </tr>
     <tr>
-      <td>4 - Posta o produto no correio</td>
-      <td>5 - Analisa o produto e retorna ao cliente que a solicitação foi negada e explica o motivo</td>
+      <td>3 - O ator recebe a informação</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
