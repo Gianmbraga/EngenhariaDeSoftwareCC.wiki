@@ -66,7 +66,7 @@ Caso a Tireguard Delievery recuse a solicitação de garantia:
       <td><h4>Ações da Tireguard Delievery</h4></td>
     </tr>
     <tr>
-      <td>1 - Acessa o pedido pelo aplicativo e solicita a garantia preenchendo o formulário</td>
+      <td>1 - Acessa o pedido e solicita a garantia preenchendo o formulário</td>
       <td>2 - Recebe a solicitação de garantia e faz uma análise da solicitação</td>
     </tr>
     <tr>
