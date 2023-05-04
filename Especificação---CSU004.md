@@ -35,19 +35,31 @@
       <td><h4>Ações da Tireguard Delievery</h4></td>
     </tr>
     <tr>
-      <td>1 - Acessa o pedido e solicita a garantia preenchendo o formulário</td>
-      <td>2 - Recebe a solicitação de garantia e faz uma análise da solicitação</td>
+      <td>1 - O ator acessa a lista de pedidos</td>
+      <td>2 - A Tireguard Delievery exibe a lista de pedidos</td>
+    </tr>
+    <tr>
+      <td>3 - O ator acessa o pedido que deseja solicitar garantia</td>
+      <td>4 - A Tireguard Delievery exibe os detalhes do pedido</td>
+    </tr>
+    <tr>
+      <td>5 - O ator preenche o formulário</td>
+      <td>6 - A Tireguard Delievery analisa a solicitação</td>
     </tr>
     <tr>
       <td></td>
-      <td>3 - Envia para o cliente um código de postagem</td>
+      <td>7 - A Tireguard Delievery envia ao ator o código de postagem</td>
     </tr>
     <tr>
-      <td>4 - Posta o produto no correio</td>
-      <td>5 - Analisa o produto e devolve o dinheiro ao cliente</td>
+      <td>8 - O ator posta o produto no correio</td>
+      <td>9 - A Tireguard Delievery analisa o produto</td>
     </tr>
     <tr>
-      <td>6 - Recebe o dinheiro de volta</td>
+      <td></td>
+      <td>10 - A Tireguard Delievery devolve o dinheiro para o ator</td>
+    </tr>
+    <tr>
+      <td>11 - O ator recebe o dinheiro de volta</td>
       <td></td>
     </tr>
   </tbody>
