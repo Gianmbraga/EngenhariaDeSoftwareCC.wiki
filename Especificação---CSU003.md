@@ -35,12 +35,12 @@
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Define o horário e a data disponíveis para realização do serviço</td>
-      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejada</td>
+      <td></td>
+      <td>1 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejada</td>
     </tr>
     <tr>
       <td></td>
-      <td>3 - Retorna para o solicitante a confirmação do agendamento</td>
+      <td>2 - Retorna para o solicitante a confirmação do agendamento</td>
     </tr>
   </tbody>
 </table>
@@ -58,12 +58,16 @@ Caso a oficina credenciada recuse a realização do serviço solicitado:
       <td><h4>Ações da oficina credenciada</h4></td>
     </tr>
     <tr>
-      <td>1 - Define o horário e a data disponíveis para realização do serviço</td>
-      <td>2 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejada</td>
+      <td></td>
+      <td>1 - Recebe uma nova solicitação de agendamento, com as especificações de serviço e data desejada</td>
     </tr>
     <tr>
       <td></td>
-      <td>3 - Retorna para o solicitante a recusa do agendamento</td>
+      <td>2 - Retorna para o solicitante a recusa do agendamento</td>
+    </tr>
+    <tr>
+      <td>3 - Decide seguir o agendamento com uma nova data ou cancelar o pedido</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
