@@ -21,8 +21,6 @@
 
 ***
 
-### Casos de uso:
-
 # Classe Pagamento:
 ### A classe pagamento é responsável por armazenar informações referentes ao pagamento
 <table>
@@ -44,6 +42,83 @@
     <tr>
       <td>Valor</td>
       <td>Valor total a ser pago</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Prestador:
+### A classe prestador é responsável por armazenar informações referentes ao prestador do serviço
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ID_Prestador</td>
+      <td>ID único referente ao prestador do serviço</td>
+    </tr>
+    <tr>
+      <td>Endereço_serviço</td>
+      <td>Endereço no qual vai ser realizado o serviço</td>
+    </tr>
+    <tr>
+      <td>Produto</td>
+      <td>Produto especifico que o prestador vai realizar o serviço</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Agendamento:
+### A classe agendamento é responsável por armazenar informações referentes ao agendamento do serviço
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Status</td>
+      <td>Mostra como esta o andamento do agendamento</td>
+    </tr>
+    <tr>
+      <td>ID_agendamento</td>
+      <td>ID único referente ao agendamento</td>
+    </tr>
+    <tr>
+      <td>Datas_Disponíveis</td>
+      <td>Referente às datas disponíveis para agendar o serviço</td>
+    </tr>
+    <tr>
+      <td>Hora</td>
+      <td>Referente às horas disponíveis para agendar o serviço</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Garantia:
+### A classe garantia é responsável por armazenar informações referentes à garantia do serviço
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Validade</td>
+      <td>Data na qual a garantia expira</td>
     </tr>
   </tbody>
 </table>
