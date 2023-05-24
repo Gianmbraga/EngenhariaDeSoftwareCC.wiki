@@ -1,5 +1,4 @@
-![image](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/assets/85034429/de0fb090-f4d6-40a7-8ee0-4b98507a3afb)
-
+![image](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/assets/85034429/bab54174-2682-4bcc-aee4-d01748dccea9)
 
 ***
 
