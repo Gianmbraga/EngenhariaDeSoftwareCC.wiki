@@ -87,7 +87,7 @@
   <tbody>
     <tr>
       <td>Status</td>
-      <td>Mostra como esta o andamento do agendamento</td>
+      <td>Mostra como esta o andamento do agendamento (pendente, confirmado, finalizado, cancelado)</td>
     </tr>
     <tr>
       <td>ID_agendamento</td>
@@ -119,6 +119,60 @@
     <tr>
       <td>Validade</td>
       <td>Data na qual a garantia expira</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Serviço:
+### A classe serviço é responsável por armazenar informações referentes ao serviço
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ID_serviço</td>
+      <td>ID único referente ao serviço solicitado</td>
+    </tr>
+    <tr>
+      <td>Produto</td>
+      <td>Produto especifico para realização do serviço</td>
+    </tr>
+    <tr>
+      <td>Status</td>
+      <td>Mostra como está o andamento do serviço (pendente, confirmado, finalizado, cancelado)</td>
+    </tr>
+    <tr>
+      <td>Tipo_serviço</td>
+      <td>Especifica qual vai ser o serviço à ser realizado</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Oficina:
+### A classe oficina é responsável por armazenar informações referentes à oficina 
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CNPJ</td>
+      <td>CNPJ referente à oficina</td>
+    </tr>
+    <tr>
+      <td>Endereço</td>
+      <td>Endereço da oficina</td>
     </tr>
   </tbody>
 </table>
