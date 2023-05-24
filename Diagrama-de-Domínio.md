@@ -44,7 +44,7 @@
       <td>Especifica qual método de pagamento vai ser realizado</td>
     </tr>
     <tr>
-      <td>Valor</td>
+      <td>Valor_total</td>
       <td>Valor total a ser pago</td>
     </tr>
   </tbody>
@@ -155,6 +155,10 @@
       <td>Tipo_serviço</td>
       <td>Especifica qual vai ser o serviço à ser realizado</td>
     </tr>
+    <tr>
+      <td>Valor_serviço</td>
+      <td>Valor referente ao serviço</td>
+    </tr>
   </tbody>
 </table>
 
@@ -177,6 +181,29 @@
     <tr>
       <td>Endereço</td>
       <td>Endereço da oficina</td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+# Classe Produtos:
+### A classe produtos é responsável por armazenar informações referentes ao produto
+<table>
+  <thead>
+    <tr>
+      <th>Atores</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Valor_produto</td>
+      <td>Valor referente ao produto</td>
+    </tr>
+    <tr>
+      <td>ID_produto</td>
+      <td>ID único referente ao produto</td>
     </tr>
   </tbody>
 </table>
