@@ -1,3 +1,8 @@
+![image](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/assets/85034429/de0fb090-f4d6-40a7-8ee0-4b98507a3afb)
+
+
+***
+
 # Classe Solicitante:
 ### A classe solicitante é responsável por armazenar informações do solicitante
 <table>
