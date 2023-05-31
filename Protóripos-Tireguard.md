@@ -13,11 +13,11 @@ Serviço de instalação (Yuri Popic)
 ![image](https://user-images.githubusercontent.com/85034429/235008770-fa57445e-d1aa-4bcd-bc50-12d98bef2f59.png)
 ![image](https://user-images.githubusercontent.com/85034429/235008806-43f8beca-2f87-4b26-9093-ab31ad12d9bc.png)
 
-Agendar serviço (Yuri Popic)
+Agendar serviço (Gianpietro Braga)
 
 ![image](https://user-images.githubusercontent.com/85034429/235009132-f8082d98-0b49-4d66-8adb-554e0dda8324.png)
 
-Formas de pagamento (Gianpietro Braga)
+Formas de pagamento (Yuri Popic)
 
 ![image](https://user-images.githubusercontent.com/85034429/235009301-d5f45441-55b2-4ff1-9aa2-fddbfe4ee887.png)
 
