@@ -26,6 +26,8 @@
 
 * [📈Diagrama de Domínio](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Diagrama-de-Dom%C3%ADnio)
 
-* [Continução do CSU - Agendamento](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso---Realiza-agendamento)
+* [👉Continução do CSU - Agendamento](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso---Realiza-agendamento)
+
+* [👉Continuação do CSU - Pagamento](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequencia-de-Casos-de-uso-Realiza-Pagamento)
 
 ***
