@@ -9,7 +9,7 @@ Cancelamento do pedido (Yuri Popic)
 ![image](https://user-images.githubusercontent.com/85034429/225767975-5002911b-4051-4023-a547-4ec8cb7844c0.png)
 
 
-Serviço de Garantia (Filipe Pedroso)
+Serviço de Garantia (Filipe Bruhns Pio Pedroso)
 
 ![image](https://user-images.githubusercontent.com/100322410/225765702-6fe5629b-2e5f-4a5b-b7b1-7c3b07767adb.png)
 
