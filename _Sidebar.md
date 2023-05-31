@@ -30,6 +30,6 @@
 
 * [👉Continuação do CSU - Pagamento](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequencia-de-Casos-de-uso-Realiza-Pagamento)
 
-* [👉Continuação do CSU - Garantia](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequencia-de-Casos-de-uso-Solicita-Garantia)
+* [👉Continuação do CSU - Garantia](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso-Solicita-Garantia)
 
 ***
