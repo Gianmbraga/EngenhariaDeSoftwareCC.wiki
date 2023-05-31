@@ -41,7 +41,7 @@ Avaliar serviço (Gianpietro Braga)
 
 ***
 
-### Garantia (Filipe Pedroso)
+### Garantia (Filipe Bruhns Pio Pedroso)
 ![image](https://user-images.githubusercontent.com/100322410/234716484-f4bb5647-2005-4e66-a79d-b7cfb9497bc9.png)
 ![image](https://user-images.githubusercontent.com/100322410/234716681-a5f3eba0-6b83-4aeb-8877-b98df98be1f5.png)
 
