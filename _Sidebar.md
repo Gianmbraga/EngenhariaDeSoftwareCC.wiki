@@ -26,4 +26,6 @@
 
 * [📈Diagrama de Domínio](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Diagrama-de-Dom%C3%ADnio)
 
+* [Sequencia do CSU - Realiza Agendamento}(https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso---Realiza-agendamento)
+
 ***
