@@ -1,2 +1,2 @@
 ## Yuri Popic
-![image](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/assets/85034429/11cfdefa-e932-4c3e-9905-58d898dcb3ac)
+![image](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/assets/85034429/bdd32c05-a100-4ff3-9590-dd6cdd12378e)
