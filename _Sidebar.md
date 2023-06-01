@@ -32,6 +32,6 @@
 
 * [👉Continuação do CSU - Garantia](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso-Solicita-Garantia)
 
-* [👉Continuação do CSU - Garantia](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso-Confirma-Agendamento)
+* [👉Continuação do CSU - Confirma Agendamento](https://github.com/Gianmbraga/EngenhariaDeSoftwareCC/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso-Confirma-Agendamento)
 
 ***
